@@ -1,0 +1,1 @@
+# jenkins-allure-practice
