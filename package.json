@@ -1,0 +1,21 @@
+{
+  "name": "jenkins-allure-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + Allure practice for Jenkins KP1 and Allure KP1",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:smoke": "playwright test --project=chromium --grep @smoke",
+    "test:statuses": "playwright test --project=chromium --grep @statuses",
+    "clean:allure": "node -e \"require('fs').rmSync('allure-results',{recursive:true,force:true})\"",
+    "allure:serve": "allure serve allure-results",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "allure-commandline": "^2.46.2",
+    "allure-js-commons": "^3.16.0",
+    "allure-playwright": "^3.16.0"
+  }
+}
