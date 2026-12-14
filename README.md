@@ -1,2 +1,2 @@
 # jenkins-allure-practice
-1
+2
